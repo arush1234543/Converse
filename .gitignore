@@ -1,0 +1,10 @@
+node_modules/
+dist/
+
+# Secrets stay out of git; .env.example is the template.
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
